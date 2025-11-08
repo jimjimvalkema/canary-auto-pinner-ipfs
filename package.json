@@ -2,7 +2,9 @@
   "type": "module",
   "dependencies": {
     "@warptoad/gigabridge-js": "0.0.7",
+    "dotenv": "^17.2.3",
     "node": "^25.1.0",
+    "tsx": "^4.20.6",
     "viem": "^2.38.6"
   },
   "devDependencies": {
